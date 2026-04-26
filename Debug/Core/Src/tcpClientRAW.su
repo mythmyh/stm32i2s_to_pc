@@ -1,0 +1,13 @@
+tcpClientRAW.c:209:6:rec_i2s_dma_rx_callback	8	static
+tcpClientRAW.c:230:13:tcp_err2	16	static
+tcpClientRAW.c:279:6:send_poolsize	24	static
+tcpClientRAW.c:305:6:recoder_wav_init	16	static
+tcpClientRAW.c:330:6:tcp_client_init	16	static
+tcpClientRAW.c:361:14:tcp_client_connected	32	static
+tcpClientRAW.c:410:14:tcp_client_recv	32	static
+tcpClientRAW.c:521:14:tcp_client_poll	24	static
+tcpClientRAW.c:551:14:tcp_client_sent	32	static
+tcpClientRAW.c:574:13:tcp_client_send	24	static
+tcpClientRAW.c:588:13:tcp_client_send2	16	static
+tcpClientRAW.c:599:13:tcp_client_connection_close	16	static
+tcpClientRAW.c:620:13:tcp_client_handle	16	static
